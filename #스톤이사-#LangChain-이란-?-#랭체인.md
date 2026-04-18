@@ -130,4 +130,81 @@ AI 앱을 쉽게 만들 수 있게 도와주는 Python/JavaScript 프레임워�
 
 <img width="1326" height="278" alt="image" src="https://github.com/user-attachments/assets/d34ed48e-b185-4b93-ae97-7dac0670cdc1" />
 
+<img width="1361" height="292" alt="image" src="https://github.com/user-attachments/assets/3bac740e-87a4-45e1-9003-46d3cc5eecc4" />
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+</head>
+
+<body>
+
+<h2>LangGraph란?</h2>
+
+<p class="section-title">한 줄 요약</p>
+<div class="highlight">
+  LangChain의 Agent를 <strong>"흐름도(그래프)"</strong>로 정밀하게 제어할 수 있는 프레임워크
+</div>
+
+<hr>
+
+<p class="section-title">왜 LangGraph가 필요한가?</p>
+<p>기존 LangChain Agent의 문제점:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>문제</th>
+      <th>설명</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>블랙박스</td>
+      <td>Agent가 어떤 판단을 할지 예측하기 어려움</td>
+    </tr>
+    <tr>
+      <td>루프 제어 불가</td>
+      <td>반복 횟수, 조건 분기를 세밀하게 못 함</td>
+    </tr>
+    <tr>
+      <td>상태 관리 어려움</td>
+      <td>복잡한 대화 흐름에서 상태 추적이 힘듦</td>
+    </tr>
+    <tr>
+      <td>병렬 실행 불가</td>
+      <td>여러 작업을 동시에 실행하기 어려움</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="margin-top:15px;">
+  LangGraph는 이 모든 문제를 <strong>그래프 구조</strong>로 해결합니다.
+</p>
+
+<hr>
+
+<p class="section-title">핵심 개념: 그래프로 AI 흐름 설계</p>
+
+<p>
+  LangGraph는 AI 앱을 <strong>노드(Node)</strong>와 <strong>엣지(Edge)</strong>로 표현합니다.
+</p>
+
+<p>
+  아래 시각화로 전체 구조를 확인해 보세요:
+</p>
+
+</body>
+</html>
+
+***
+
+<img width="1021" height="802" alt="image" src="https://github.com/user-attachments/assets/2ae16582-10d3-49dd-8cbe-9a9f3480d292" />
+
+
+
+
+
+
 
