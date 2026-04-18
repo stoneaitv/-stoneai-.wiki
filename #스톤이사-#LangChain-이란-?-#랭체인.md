@@ -2,10 +2,13 @@
 AI 앱을 쉽게 만들 수 있게 도와주는 Python/JavaScript 프레임워크입니다.
 
 ## ChatGPT 같은 LLM(대형 언어 모델)은 강력하지만, 실제 서비스를 만들려면 이런 것들이 필요합니다:
-## **긴 대화 기억하기**
-ㅇ 외부 데이터(PDF, DB 등) 검색하기
-ㅇ 여러 AI 기능을 순서대로 실행하기
-ㅇ 검색, 계산 같은 도구 사용하기
+
+### 긴 대화 기억하기
+<ul>
+  <li>외부 데이터(PDF, DB 등) 검색하기</li>
+  <li>여러 AI 기능을 순서대로 실행하기</li>
+  <li>검색, 계산 같은 도구 사용하기</li>
+</ul>
 
 
 <img width="1575" height="1045" alt="image" src="https://github.com/user-attachments/assets/fc51622a-cdbe-46e4-9f12-c9b088189467" />
