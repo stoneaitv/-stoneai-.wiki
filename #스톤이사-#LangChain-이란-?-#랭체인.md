@@ -11,6 +11,22 @@ AI 앱을 쉽게 만들 수 있게 도와주는 Python/JavaScript 프레임워�
 </ul>
 
 
+<h3>실제 활용 예시</h3>
+
+<p><strong>사용자:</strong> "삼성전자 최근 뉴스 요약해줘"</p>
+
+<p><strong>LangChain 흐름:</strong></p>
+
+<ol>
+  <li><strong>[Agent]</strong> 웹 검색 도구 선택</li>
+  <li><strong>[Tool]</strong> 구글에서 뉴스 검색</li>
+  <li><strong>[Chain]</strong> 검색 결과 → LLM에 전달</li>
+  <li><strong>[LLM]</strong> 내용 요약</li>
+  <li><strong>[Memory]</strong> 대화 기록 저장</li>
+</ol>
+
+<p>→ 사용자에게 요약 반환</p>
+
 <img width="1575" height="1045" alt="image" src="https://github.com/user-attachments/assets/fc51622a-cdbe-46e4-9f12-c9b088189467" />
 
 
