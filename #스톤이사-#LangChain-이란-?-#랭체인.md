@@ -1,6 +1,9 @@
 # LangChain이란?
 AI 앱을 쉽게 만들 수 있게 도와주는 Python/JavaScript 프레임워크입니다.
 
+<img width="796" height="631" alt="image" src="https://github.com/user-attachments/assets/06d09233-8320-4db0-9c9f-c6f48dff2754" />
+
+
 ## ChatGPT 같은 LLM(대형 언어 모델)은 강력하지만, 실제 서비스를 만들려면 이런 것들이 필요합니다:
 
 ### 긴 대화 기억하기
